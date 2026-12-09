@@ -6,7 +6,7 @@ export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), '');
 
   return {
-    base: '/eduapp-admin/',
+    base: '/eduapp-admin-1/',
 
     plugins: [react()],
 
